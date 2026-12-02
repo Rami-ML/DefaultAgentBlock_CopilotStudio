@@ -1,5 +1,7 @@
 # Agent Governance for Microsoft Copilot Studio
 
+LinkedIn: https://www.linkedin.com/in/rkafahje/
+
 Custom Dataverse plug-in governance for Microsoft Copilot Studio environments.
 
 This repository contains a reusable governance approach for controlling agent creation in Microsoft Power Platform / Copilot Studio.
